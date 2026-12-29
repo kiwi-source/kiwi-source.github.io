@@ -1,0 +1,5 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+{{ if eq .Section "blog" }}<time class="date">{{ .Date.Format "January 2, 2006" }}</time>{{ end }}
+{{ .Content }}
+{{ end }}

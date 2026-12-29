@@ -1,0 +1,13 @@
+<header class="page-nav-header">
+  <nav class="wrap">
+    <a class="site-logo" href="{{ "/" | relURL }}">{{ site.Title }}</a>
+    {{ if not (and .IsPage (eq .Section "projects")) }}
+    <div class="nav-links">
+      <a href="{{ "/" | relURL }}"{{ if .IsHome }} aria-current="page"{{ end }}>{{ T "home" }}</a>
+      <a href="{{ "projects/" | relURL }}"{{ if eq .Section "projects" }} aria-current="page"{{ end }}>{{ T "projects" }}</a>
+      <a href="{{ "blog/" | relURL }}"{{ if eq .Section "blog" }} aria-current="page"{{ end }}>{{ T "blog" }}</a>
+      <a href="mailto:{{ site.Params.email }}">{{ T "contact" }}</a>
+    </div>
+    {{ end }}
+  </nav>
+</header>

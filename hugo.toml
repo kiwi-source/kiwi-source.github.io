@@ -1,0 +1,11 @@
+baseURL = 'https://kiwi-source.github.io/'
+locale = 'en-us'
+timeZone = 'America/Chicago'
+title = 'kiwi'
+theme = 'kiwi'
+disableKinds = ['taxonomy', 'term']
+
+[params]
+  email = '01kiwisource@gmail.com'
+  github = 'https://github.com/kiwi-source'
+  youtube = 'https://www.youtube.com/@kiwi-source'

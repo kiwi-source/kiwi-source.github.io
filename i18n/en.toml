@@ -1,0 +1,7 @@
+home = "Home"
+projects = "Projects"
+blog = "Blog"
+contact = "Contact"
+view_all_projects = "View all Projects"
+recent_projects = "Recent Projects"
+no_posts = "No posts yet."

@@ -1,0 +1,7 @@
+<a class="card" href="{{ .RelPermalink }}">
+  {{ $img := "images/placeholder-pcb.png" | relURL }}
+  {{ with .Resources.GetMatch "thumbnail.*" }}{{ $img = .RelPermalink }}{{ end }}
+  <img src="{{ $img }}" alt="">
+  <h3>{{ .Title }}</h3>
+  <p>{{ .Summary | plainify }}</p>
+</a>
