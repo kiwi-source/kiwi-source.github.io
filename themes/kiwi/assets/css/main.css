@@ -14,7 +14,9 @@ h1, h2, h3 { font-family: Inter, system-ui, sans-serif; line-height: 1.2; }
 h1 { font-size: 2.75rem; margin: 0 0 1rem; }
 h2 { font-size: 1.5rem; margin: 2.5rem 0 1rem; }
 a { color: var(--accent-dark); text-decoration: none; }
-a:where(:not(.button)):hover { text-decoration: underline; }
+@media (hover: hover) {
+  a:where(:not(.button)):hover { text-decoration: underline; }
+}
 :focus-visible { outline: 3px solid var(--accent-dark); outline-offset: 2px; }
 img { max-width: 100%; }
 .wrap { width: 100%; max-width: 880px; margin: 0 auto; padding: 0 1.25rem; }
@@ -25,7 +27,9 @@ main.wrap { flex: 1; padding-top: 3rem; padding-bottom: 4rem; }
   align-items: center; min-height: 60px; gap: 1rem; }
 .page-nav-header a { color: #fff; font-weight: 600; font-size: 1.05rem;
   border-bottom: 3px solid transparent; transition: border-bottom-color .25s; }
-.page-nav-header a:hover { text-decoration: none; border-bottom-color: #fff; }
+@media (hover: hover) {
+  .page-nav-header a:hover { text-decoration: none; border-bottom-color: #fff; }
+}
 .site-logo { font: 600 1.6rem Inter, sans-serif !important; }
 .nav-links { display: flex; gap: 1.5rem; }
 .page-nav-header .nav-links [aria-current] { border-bottom-color: #fff; }
@@ -36,9 +40,16 @@ main.wrap { flex: 1; padding-top: 3rem; padding-bottom: 4rem; }
 .button { display: inline-block; margin: .25rem .5rem .25rem 0; padding: .65rem 1.25rem;
   background: var(--accent); color: #fff; font-weight: 600;
   transition: background-color .25s, color .25s; }
-.button:hover, .button:focus-visible { background: var(--accent-dark); text-decoration: none; }
+@media (hover: hover) {
+  .button:hover { background: var(--accent-dark); text-decoration: none; }
+}
+.button:focus-visible { background: var(--accent-dark); text-decoration: none; }
 .button.outline { background: transparent; color: var(--text); }
-.button.outline:hover, .button.outline:focus-visible { background: #eef0f3;
+@media (hover: hover) {
+  .button.outline:hover { background: #eef0f3;
+  color: var(--accent-dark); }
+}
+.button.outline:focus-visible { background: #eef0f3;
   color: var(--accent-dark); }
 
 .grid { position: relative; display: grid; gap: 1rem; padding-top: .75rem; margin: 0 -.75rem;
@@ -50,9 +61,17 @@ main.wrap { flex: 1; padding-top: 3rem; padding-bottom: 4rem; }
 .card h3 { margin: .75rem 0 .25rem; text-decoration: underline 2px transparent; text-underline-offset: 6px; text-decoration-skip-ink: none;
   transition: color .25s, text-decoration-color .25s; }
 .card p { margin: 0; color: var(--muted); }
-.card:hover { text-decoration: none; }
-.card:hover, .card:focus-visible { background: #eef0f3; }
-.card:hover h3, .card:focus-visible h3 { color: var(--accent-dark); text-decoration-color: var(--accent-dark); }
+@media (hover: hover) {
+  .card:hover { text-decoration: none; }
+}
+@media (hover: hover) {
+  .card:hover { background: #eef0f3; }
+}
+.card:focus-visible { background: #eef0f3; }
+@media (hover: hover) {
+  .card:hover h3 { color: var(--accent-dark); text-decoration-color: var(--accent-dark); }
+}
+.card:focus-visible h3 { color: var(--accent-dark); text-decoration-color: var(--accent-dark); }
 
 .page-footer { border-top: 1px solid var(--line); padding: 1.5rem 0; color: var(--muted); }
 .page-footer .wrap { display: flex; flex-wrap: wrap; gap: 1.25rem; }
@@ -64,12 +83,20 @@ main.wrap { flex: 1; padding-top: 3rem; padding-bottom: 4rem; }
   border-top: 2px solid var(--accent); }
 .posts a { display: flex; align-items: baseline; gap: 1.5rem; padding: .75rem;
   color: var(--text); transition: background-color .25s; }
-.posts a:hover { text-decoration: none; }
-.posts a:hover, .posts a:focus-visible { background: #eef0f3; }
+@media (hover: hover) {
+  .posts a:hover { text-decoration: none; }
+}
+@media (hover: hover) {
+  .posts a:hover { background: #eef0f3; }
+}
+.posts a:focus-visible { background: #eef0f3; }
 .posts time { flex: 0 0 7rem; color: var(--muted); }
 .posts span { text-decoration: underline 2px transparent; text-underline-offset: 6px; text-decoration-skip-ink: none;
   transition: color .25s, text-decoration-color .25s; }
-.posts a:hover span, .posts a:focus-visible span { color: var(--accent-dark); text-decoration-color: var(--accent-dark); }
+@media (hover: hover) {
+  .posts a:hover span { color: var(--accent-dark); text-decoration-color: var(--accent-dark); }
+}
+.posts a:focus-visible span { color: var(--accent-dark); text-decoration-color: var(--accent-dark); }
 .date { display: block; color: var(--muted); font-size: .9rem; }
 pre { overflow-x: auto; padding: 1rem; border: 1px solid var(--line); }
 
