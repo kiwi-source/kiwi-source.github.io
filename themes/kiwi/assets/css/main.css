@@ -72,3 +72,8 @@ main.wrap { flex: 1; padding-top: 3rem; padding-bottom: 4rem; }
 .posts a:hover span, .posts a:focus-visible span { color: var(--accent-dark); text-decoration-color: var(--accent-dark); }
 .date { display: block; color: var(--muted); font-size: .9rem; }
 pre { overflow-x: auto; padding: 1rem; border: 1px solid var(--line); }
+
+/* Phones: the links wrap under the site name */
+@media (max-width: 480px) {
+  .page-nav-header nav { padding-top: .75rem; padding-bottom: .75rem; row-gap: .25rem; }
+}
