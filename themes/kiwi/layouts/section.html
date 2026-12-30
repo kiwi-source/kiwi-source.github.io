@@ -3,7 +3,7 @@
 {{ .Content }}
 <ul class="posts">
   {{ range .Pages.ByDate.Reverse }}
-    <li><time>{{ .Date.Format "January 2, 2006" }}</time><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+    <li><a href="{{ .RelPermalink }}"><time>{{ .Date.Format "Jan 2, 2006" }}</time><span>{{ .Title }}</span></a></li>
   {{ else }}
     <li>{{ T "no_posts" }}</li>
   {{ end }}

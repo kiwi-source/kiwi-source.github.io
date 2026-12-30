@@ -59,7 +59,16 @@ main.wrap { flex: 1; padding-top: 3rem; padding-bottom: 4rem; }
 .page-footer a { display: inline-flex; align-items: center; gap: .4rem; }
 .page-footer img { width: 18px; height: 18px; }
 
-.posts { list-style: none; padding: 0; }
-.posts li { padding: .75rem 0; border-bottom: 1px solid var(--line); }
-.posts time, .date { display: block; color: var(--muted); font-size: .9rem; }
+.posts { position: relative; list-style: none; padding: .75rem 0 0; margin: 0 -.75rem; }
+.posts::before { content: ""; position: absolute; top: 0; left: .75rem; right: .75rem;
+  border-top: 2px solid var(--accent); }
+.posts a { display: flex; align-items: baseline; gap: 1.5rem; padding: .75rem;
+  color: var(--text); transition: background-color .25s; }
+.posts a:hover { text-decoration: none; }
+.posts a:hover, .posts a:focus-visible { background: #eef0f3; }
+.posts time { flex: 0 0 7rem; color: var(--muted); }
+.posts span { text-decoration: underline 2px transparent; text-underline-offset: 6px; text-decoration-skip-ink: none;
+  transition: color .25s, text-decoration-color .25s; }
+.posts a:hover span, .posts a:focus-visible span { color: var(--accent-dark); text-decoration-color: var(--accent-dark); }
+.date { display: block; color: var(--muted); font-size: .9rem; }
 pre { overflow-x: auto; padding: 1rem; border: 1px solid var(--line); }
