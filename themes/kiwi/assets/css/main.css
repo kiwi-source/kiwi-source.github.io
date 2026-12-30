@@ -104,3 +104,12 @@ pre { overflow-x: auto; padding: 1rem; border: 1px solid var(--line); }
 @media (max-width: 480px) {
   .page-nav-header nav { padding-top: .75rem; padding-bottom: .75rem; row-gap: .25rem; }
 }
+
+/* Touch screens: show the effect only while pressing */
+@media (hover: none) {
+  .page-nav-header a:active { border-bottom-color: #fff; }
+  .button:active { background: var(--accent-dark); }
+  .button.outline:active { background: #eef0f3; color: var(--accent-dark); }
+  .card:active, .posts a:active { background: #eef0f3; }
+  .card:active h3, .posts a:active span { color: var(--accent-dark); text-decoration-color: var(--accent-dark); }
+}
