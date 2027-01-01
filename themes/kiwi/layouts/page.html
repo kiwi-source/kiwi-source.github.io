@@ -1,5 +1,11 @@
 {{ define "main" }}
 <h1>{{ .Title }}</h1>
-{{ if eq .Section "blog" }}<time class="date">{{ .Date.Format "Jan 2, 2006" }}</time>{{ end }}
+{{ if in (slice "blog" "projects") .Section }}
+  {{ $published := .Date.Format "Jan 2, 2006" }}
+  {{ $updated := .Lastmod.Format "Jan 2, 2006" }}
+  <time class="date">Published: {{ $published }}</time>
+  {{ if ne $updated $published }}<time class="date">Updated: {{ $updated }}</time>{{ end }}
+{{ end }}
 {{ .Content }}
+{{ if eq .Section "blog" }}<p class="back"><a href="{{ "blog/" | relURL }}">{{ T "all_posts" }}</a></p>{{ end }}
 {{ end }}

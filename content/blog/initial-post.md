@@ -1,6 +1,7 @@
 ---
 title: Initial Post
 date: 2026-12-29T21:41:24-06:00
+lastmod:
 draft: false
 ---
 Hi, this is the first post of this blog. I'm not exactly sure what topics I'll be discussing, but I'll hope you'll find them to be insightful nonetheless. 

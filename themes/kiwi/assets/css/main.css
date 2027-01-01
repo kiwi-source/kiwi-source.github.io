@@ -77,3 +77,6 @@ pre { overflow-x: auto; padding: 1rem; border: 1px solid var(--line); }
 @media (max-width: 480px) {
   .page-nav-header nav { padding-top: .75rem; padding-bottom: .75rem; row-gap: .25rem; }
 }
+
+.back { text-align: center; margin-top: 3rem; }
+.back a { text-decoration: underline; text-underline-offset: 4px; }
