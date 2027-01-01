@@ -3,7 +3,7 @@ title: Initial Post
 date: 2026-12-29T21:41:24-06:00
 draft: false
 ---
-![](Attachments/snake.jpg)Hi, this is the first post of this blog. I'm not exactly sure what topics I'll be discussing, but I'll hope you'll find them to be insightful nonetheless. 
+Hi, this is the first post of this blog. I'm not exactly sure what topics I'll be discussing, but I'll hope you'll find them to be insightful nonetheless. 
 
 I'll start by listing some tools that are a joy to use. The first being [Obsidian](https://obsidian.md/), where I'm currently editing the Markdown file for this page. I can't recommend it enough for note-taking. Since everything is stored in files that are saved locally, there's no worry of losing access to your notes even if Obsidian were to shut down. These notes can also be synced between multiple devices using [Syncthing](https://syncthing.net/) for editing or backup purposes. 
 
@@ -13,6 +13,6 @@ I used [Inkscape](https://inkscape.org/) to create the logo for this website and
 
 Thanks for reading, I'll leave you with an image of a cute snake I saw at the zoo recently.
 
-![](snake.jpg)
+![green snake](/images/snake.jpg)
 
 
